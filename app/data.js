@@ -34,8 +34,11 @@ export const themes = [
 ];
 
 export const thesis = {
-  meta: "Undergraduate thesis · DHARA · Department of CSE, AUST",
-  title: "IoT and image processing based irrigation scheduling for water savings quantification across rice growth stages",
+  meta: "Undergraduate thesis · Department of CSE, AUST",
+  title: "DHARA: IoT and Image Processing–Based Irrigation Scheduling for Water Savings Quantification Across Rice Growth Stages",
+  supervisor: "Prof. Dr. Md. Shamim Akhter",
+  supervisorTitle: "Professor, Department of CSE, AUST",
+  supervisorUrl: "https://www.aust.edu/cse/faculty_member/prof_dr_md_shamim_akhter",
   summary: "A field study on BRRI rice across the Boro and Aman seasons that combines low-cost sensors, field photographs, and weather and satellite data to decide when a paddy needs water.",
   points: [
     "Growth-stage identification from field images with a CNN (MobileNet), checked against BBCH-style stages",
@@ -74,7 +77,8 @@ export const projects = [
 export const kindColor = { Research: "#7c3aed", Web: "#2563eb", "Live site": "#0d9488", Mobile: "#16a34a", Game: "#ea580c" };
 
 export const leadership = [
-  ["Director, Website & App Development Team", "Current", "AUST Robotics Club · led the club's first full-stack web application and supervised later full-stack projects"],
+  ["Joint Secretary", "Spring 2025", "AUST Robotics Club"],
+  ["Director, Website & App Development Team", "Fall 2024", "AUST Robotics Club · led the club's first full-stack web application and supervised later full-stack projects"],
   ["Assistant Director, Website", "Spring 2024", "Built the Robotics Club and AUST Rover Challenge 2.0 websites with the web team"],
   ["Sub-Executive, Research & Development", "Fall 2023", "AUST Robotics Club"],
   ["Junior Sub-Executive, Research & Development", "Fall 2022", "AUST Robotics Club"],

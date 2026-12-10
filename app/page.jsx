@@ -115,6 +115,7 @@ export default function Home() {
             <h3>{thesis.title}</h3>
             <p>{thesis.summary}</p>
             <ul>{thesis.points.map((p) => <li key={p}>{p}</li>)}</ul>
+            <p className="sup">Supervisor: <a href={thesis.supervisorUrl} target="_blank" rel="noopener noreferrer">{thesis.supervisor}</a>, {thesis.supervisorTitle}</p>
           </div>
         </Band>
 
