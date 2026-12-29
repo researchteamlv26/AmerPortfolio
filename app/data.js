@@ -104,3 +104,22 @@ export const skills = [
   ["Tools and hardware", "Git, GitHub, LaTeX, Kaggle, Google Colab, ESP32, Arduino, Proteus, Cisco Packet Tracer"],
   ["Design", "Figma, Adobe Premiere Pro, After Effects, Animate"],
 ];
+
+// Hero highlight bullets: [badge text, line]
+export const highlights = [
+  ["AUST", "Undergraduate thesis DHARA, on IoT and image-based rice irrigation, supervised by Prof. Dr. Md. Shamim Akhter"],
+  ["ICCIT", "Two papers at ICCIT 2026 on rice growth-stage prediction and Bangla emotion detection"],
+  ["ARC", "Joint Secretary and former Director of Website & App Development, AUST Robotics Club"],
+  ["CSE", "Merit scholarship from AUST CSE seven times, Fall 2022 – Fall 2025"],
+];
+
+export const heroStats = [
+  ["3.91", "CGPA out of 4.00"],
+  ["5", "papers and manuscripts"],
+  ["11", "projects built"],
+];
+
+export const orgBadge = {
+  Leadership: { text: "ARC", color: "#0d9488" },
+  Education: { text: "AUST", color: "#1e40af" },
+};
