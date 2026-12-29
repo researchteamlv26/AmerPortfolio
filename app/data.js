@@ -78,7 +78,7 @@ export const kindColor = { Research: "#7c3aed", Web: "#2563eb", "Live site": "#0
 
 export const leadership = [
   ["Joint Secretary", "Spring 2025", "AUST Robotics Club"],
-  ["Director, Website & App Development Team", "Fall 2024", "AUST Robotics Club · led the club's first full-stack web application and supervised later full-stack projects"],
+  ["Director, Website & App Development Team", "Fall 2024", "AUST Robotics Club · Led the club's first full-stack web application and supervised later full-stack projects"],
   ["Assistant Director, Website", "Spring 2024", "Built the Robotics Club and AUST Rover Challenge 2.0 websites with the web team"],
   ["Sub-Executive, Research & Development", "Fall 2023", "AUST Robotics Club"],
   ["Junior Sub-Executive, Research & Development", "Fall 2022", "AUST Robotics Club"],
@@ -109,7 +109,7 @@ export const skills = [
 export const highlights = [
   ["AUST", "Undergraduate thesis DHARA, on IoT and image-based rice irrigation, supervised by Prof. Dr. Md. Shamim Akhter"],
   ["ICCIT", "Two papers at ICCIT 2026 on rice growth-stage prediction and Bangla emotion detection"],
-  ["ARC", "Joint Secretary and former Director of Website & App Development, AUST Robotics Club"],
+  ["ARC", "Joint Secretary (Spring 2025) and Director of Website & App Development (Fall 2024), AUST Robotics Club"],
   ["CSE", "Merit scholarship from AUST CSE seven times, Fall 2022 – Fall 2025"],
 ];
 

@@ -1,6 +1,6 @@
 import {
   profile, themes, thesis, publications, manuscripts, projects, kindColor,
-  leadership, education, awards, skills, highlights, heroStats, orgBadge,
+  leadership, education, awards, skills, highlights, heroStats, news,
 } from "./data";
 import { Mail, GitHub, LinkedIn, ThemeIcon } from "./icons";
 import HeroCanvas from "./HeroCanvas";
@@ -70,19 +70,21 @@ function ProjectCard({ item: [kind, title, text, tech, url] }) {
   );
 }
 
-function Timeline({ items, badge }) {
+// Rows with the date in a fixed left column, so every date lines up.
+function DatedList({ items, className = "" }) {
   return (
-    <ul className="tl">
-      {items.map(([h, d, s]) => (
-        <li key={h}>
-          <span className="logo" style={{ background: badge.color }}>{badge.text}</span>
+    <ol className={`dated ${className}`}>
+      {items.map(([d, h, s]) => (
+        <li key={h + d}>
+          <time>{d}</time>
+          <span className="dot" aria-hidden="true" />
           <div>
-            <div className="tlh"><b>{h}</b><span className="d">{d}</span></div>
-            <p>{s}</p>
+            <h3>{h}</h3>
+            {s && <p>{s}</p>}
           </div>
         </li>
       ))}
-    </ul>
+    </ol>
   );
 }
 
@@ -122,6 +124,13 @@ export default function Home() {
       </header>
 
       <main>
+        <section className="sec news" aria-label="Latest updates">
+          <div className="newsBox">
+            <h2 className="newsT">Latest updates</h2>
+            <DatedList items={news.map(([d, t]) => [d, t, ""])} className="compact" />
+          </div>
+        </section>
+
         <section id="education" className="sec">
           <Head k="Education" title="Where I study" />
           <div className="edu">
@@ -194,8 +203,17 @@ export default function Home() {
         </section>
 
         <section id="experience" className="sec">
-          <Head k="Experience" title="Leadership" note="AUST Robotics Club, Fall 2022 to present." />
-          <Timeline items={leadership} badge={orgBadge.Leadership} />
+          <Head k="Experience" title="Leadership" />
+          <article className="org">
+            <header className="orgHead">
+              <img src={`${base}/arc-logo.png`} alt="AUST Robotics Club logo" width="256" height="256" />
+              <div>
+                <h3>AUST Robotics Club</h3>
+                <p>Ahsanullah University of Science and Technology · Fall 2022 – Present</p>
+              </div>
+            </header>
+            <DatedList items={leadership.map(([h, d, s]) => [d, h, s === "AUST Robotics Club" ? "" : s.replace("AUST Robotics Club · ", "")])} />
+          </article>
         </section>
 
         <section id="awards" className="sec tint3">
