@@ -47,7 +47,7 @@ img { max-width: 100%; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; color: #e2e8f0; background: radial-gradient(900px 500px at 80% 0%, #1d4ed855, transparent 70%), radial-gradient(700px 400px at 0% 100%, #0891b244, transparent 70%), linear-gradient(180deg, #0b1530, #0f1f45 70%, #122a5c); }
-.heroCanvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.heroCanvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; -webkit-mask-image: linear-gradient(180deg, transparent 35%, #000 80%); mask-image: linear-gradient(180deg, transparent 35%, #000 80%); }
 .heroIn { position: relative; max-width: 1180px; margin: 0 auto; padding: 120px max(4vw, 16px) 72px; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 48px; align-items: center; }
 .hello { margin: 0 0 10px; color: #7dd3fc; font-weight: 600; font-size: 15px; }
 .hero h1 { font-size: clamp(46px, 7vw, 80px); line-height: 1; color: #fff; letter-spacing: -0.03em; }
@@ -69,9 +69,8 @@ img { max-width: 100%; }
 .icon:hover { background: #ffffff24; }
 .btn:focus-visible, .icon:focus-visible, .pcard:focus-visible, .menuBtn:focus-visible { outline: 3px solid #fde047; outline-offset: 3px; }
 .portrait { position: relative; justify-self: center; width: min(360px, 100%); }
-.portrait img { position: relative; display: block; width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 22%; border-radius: 28px; border: 6px solid #ffffff1f; box-shadow: 0 30px 60px -20px #000c; }
-.ring { position: absolute; inset: -14px; border-radius: 36px; background: conic-gradient(from 120deg, #2563eb, #06b6d4, #2563eb); filter: blur(26px); opacity: .45; animation: spin 14s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
+.portrait img { position: relative; display: block; width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: 50% 22%; border-radius: 24px; border: 1px solid #ffffff33; box-shadow: 0 30px 60px -24px #000d; }
+.ring { position: absolute; inset: 18px -18px -18px 18px; border-radius: 28px; border: 2px solid #38bdf866; background: linear-gradient(135deg, #2563eb22, #06b6d41a); }
 .portrait .badge { position: absolute; left: 50%; bottom: -16px; transform: translateX(-50%); white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; background: #fff; color: var(--ink); font-size: 13.5px; font-weight: 600; padding: 8px 14px; border-radius: 999px; box-shadow: 0 10px 24px -10px #000a; }
 .portrait .badge i { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px #22c55e33; }
 @media (max-width: 860px) {

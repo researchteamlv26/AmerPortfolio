@@ -53,13 +53,13 @@ export default function HeroCanvas() {
       ctx.lineWidth = 1;
       for (let r = 0; r < ROWS; r++) {
         const fade = 1 - r / ROWS;
-        ctx.strokeStyle = `rgba(125, 211, 252, ${0.08 + fade * 0.38})`;
+        ctx.strokeStyle = `rgba(125, 211, 252, ${0.05 + fade * 0.3})`;
         ctx.beginPath();
         pts[r].forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
         ctx.stroke();
       }
       for (let c = 0; c < COLS; c += 2) {
-        ctx.strokeStyle = "rgba(96, 165, 250, 0.16)";
+        ctx.strokeStyle = "rgba(96, 165, 250, 0.12)";
         ctx.beginPath();
         for (let r = 0; r < ROWS; r++) {
           const [x, y] = pts[r][c];
@@ -67,20 +67,10 @@ export default function HeroCanvas() {
         }
         ctx.stroke();
       }
-      // a small satellite-like dot orbiting above the surface
-      const ox = W * 0.5 + Math.cos(t * 0.35) * W * 0.32;
-      const oy = H * 0.2 + Math.sin(t * 0.35) * H * 0.06;
-      const g = ctx.createRadialGradient(ox, oy, 0, ox, oy, 18);
-      g.addColorStop(0, "rgba(253, 224, 71, 0.95)");
-      g.addColorStop(1, "rgba(253, 224, 71, 0)");
-      ctx.fillStyle = g;
-      ctx.beginPath();
-      ctx.arc(ox, oy, 18, 0, Math.PI * 2);
-      ctx.fill();
     };
 
     const loop = (ms) => {
-      if (visible) draw(ms / 1000);
+      if (visible) draw(ms / 2600);
       raf = requestAnimationFrame(loop);
     };
 
